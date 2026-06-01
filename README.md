@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
@@ -52,4 +51,3 @@ Join our community of developers creating universal apps.
 =======
 # MonkeReads
 An audiobook &lt;-> Ereader synchronizer for phones
->>>>>>> b04a8825ddc57867631cd9a8f900f3ff79480558
